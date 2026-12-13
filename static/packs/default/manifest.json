@@ -1,0 +1,77 @@
+{
+  "id": "default",
+  "version": 3,
+  "name": "Textures de base",
+  "textures": [
+    {
+      "id": "broyat",
+      "name": "Broyat de bois",
+      "svg": "textures/broyat.svg"
+    },
+    {
+      "id": "foin",
+      "name": "Foin",
+      "svg": "textures/foin.svg"
+    },
+    {
+      "id": "paille",
+      "name": "Paille",
+      "svg": "textures/paille.svg"
+    },
+    {
+      "id": "feuilles",
+      "name": "Feuilles mortes",
+      "svg": "textures/feuilles.svg"
+    },
+    {
+      "id": "prairie",
+      "name": "Prairie",
+      "svg": "textures/prairie.svg"
+    },
+    {
+      "id": "labour",
+      "name": "Labour",
+      "svg": "textures/labour.svg"
+    },
+    {
+      "id": "sol-nu",
+      "name": "Sol nu",
+      "svg": "textures/sol-nu.svg"
+    },
+    {
+      "id": "sable",
+      "name": "Sable",
+      "svg": "textures/sable.svg"
+    },
+    {
+      "id": "fumier",
+      "name": "Fumier",
+      "svg": "textures/fumier.svg"
+    },
+    {
+      "id": "herbe-fraiche",
+      "name": "Herbe fraîche / tonte",
+      "svg": "textures/herbe-fraiche.svg"
+    },
+    {
+      "id": "carton",
+      "name": "Carton",
+      "svg": "textures/carton.svg"
+    },
+    {
+      "id": "brf",
+      "name": "BRF",
+      "svg": "textures/brf.svg"
+    },
+    {
+      "id": "compost",
+      "name": "Compost",
+      "svg": "textures/compost.svg"
+    },
+    {
+      "id": "cut-and-drop",
+      "name": "Cut & Drop (végétaux coupés sur place)",
+      "svg": "textures/cut-and-drop.svg"
+    }
+  ]
+}
